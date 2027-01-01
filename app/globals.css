@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@keyframes zexsenFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes zexsenPulseGlow {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes zexsenShimmer {
+  0% {
+    transform: translateX(-140%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(240%) skewX(-18deg);
+  }
+}
+
+@keyframes zexsenModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-zexsen-float {
+  animation: zexsenFloat 5.5s ease-in-out infinite;
+}
+
+.animate-zexsen-glow {
+  animation: zexsenPulseGlow 6s ease-in-out infinite;
+}
+
+.animate-zexsen-modal {
+  animation: zexsenModalIn 0.22s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.zexsen-reveal {
+  opacity: 0;
+  transform: translateY(22px) scale(0.99);
+  transition:
+    opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: transform, opacity;
+}
+
+.zexsen-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.zexsen-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.zexsen-shimmer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.45),
+    transparent
+  );
+  transform: translateX(-140%) skewX(-18deg);
+  transition: none;
+  pointer-events: none;
+}
+
+.zexsen-shimmer:hover::after {
+  animation: zexsenShimmer 0.85s ease forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-zexsen-float,
+  .animate-zexsen-glow,
+  .animate-zexsen-modal {
+    animation: none;
+  }
+
+  .zexsen-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .zexsen-shimmer::after {
+    display: none;
+  }
+}
