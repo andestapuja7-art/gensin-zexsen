@@ -78,7 +78,7 @@ export default function MarketplaceSections({
   }, [filteredAccounts.length, selectedServer, selectedStatus, search]);
 
   const floatingWaUrl = `https://wa.me/${adminWa}?text=${encodeURIComponent(
-    `Halo Admin Jual Beli Genshin Impact Zexsen (${BRAND_NAME}), saya mau tanya soal beli akun & rekber Genshin Impact.`
+    `Halo Admin Jual Beli Akun Genshin Impian (${BRAND_NAME}), saya mau tanya soal beli akun & rekber Genshin Impact.`
   )}`;
 
   return (
@@ -91,7 +91,7 @@ export default function MarketplaceSections({
               Katalog {BRAND_NAME} · Genshin Only
             </p>
             <h2 className="mt-2 text-2xl font-black text-white sm:text-3xl">
-              Jual Beli Genshin Impact Zexsen
+              Jual Beli Akun Genshin Impian
             </h2>
           </div>
 
@@ -144,7 +144,7 @@ export default function MarketplaceSections({
             {filteredAccounts.map((acc, index) => {
               const buyUrl = `https://wa.me/${adminWa}?text=${encodeURIComponent(
                 [
-                  `Halo Admin Jual Beli Genshin Impact Zexsen (${BRAND_NAME}), saya mau *BELI AKUN GENSHIN*:`,
+                  `Halo Admin Jual Beli Akun Genshin Impian (${BRAND_NAME}), saya mau *BELI AKUN GENSHIN*:`,
                   `• Kode: ${acc.code}`,
                   `• Judul: ${acc.title}`,
                   `• Server: ${acc.server} (${acc.ar})`,

@@ -44,7 +44,7 @@ export default function HomePage() {
 
               <h1 className="text-4xl font-black leading-[1.06] tracking-tight text-white sm:text-5xl lg:text-[3.45rem]">
                 <span className="bg-gradient-to-r from-amber-100 via-amber-300 to-amber-500 bg-clip-text text-transparent">
-                  Jual Beli Genshin Impact Zexsen
+                  Jual Beli Akun Genshin Impian
                 </span>
               </h1>
 
