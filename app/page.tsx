@@ -7,13 +7,13 @@ export default function HomePage() {
   const featured = ACCOUNTS[0];
 
   return (
-    <div className="min-h-screen bg-[radial-gradient(ellipse_at_top,#0f2347_0%,#071124_52%,#040914_100%)] text-white">
-      <header className="sticky top-0 z-30 border-b border-sky-300/15 bg-[#061022]/85 backdrop-blur">
+    <div className="min-h-screen bg-transparent text-white">
+      <header className="sticky top-0 z-30 border-b border-sky-200/20 bg-[#041230]/80 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-4">
           <Link href="/" className="text-base font-black tracking-wide text-amber-300">
             {BRAND_NAME}
           </Link>
-          <nav className="flex flex-wrap items-center gap-5 text-sm text-sky-100/80">
+          <nav className="flex flex-wrap items-center gap-5 text-sm text-sky-100/90">
             <a href="#katalog" className="hover:text-amber-200">
               Katalog
             </a>
@@ -31,25 +31,25 @@ export default function HomePage() {
       </header>
 
       <main className="relative z-10 mx-auto max-w-6xl space-y-16 px-6 py-12">
-        <section className="relative overflow-hidden rounded-[2rem] border border-sky-300/20 bg-gradient-to-br from-[#122b59]/95 via-[#0a1936]/95 to-[#050d1d] p-8 shadow-[0_35px_100px_-25px_rgba(3,12,34,0.92)] md:p-12">
-          <div className="pointer-events-none absolute inset-x-10 top-0 h-px bg-gradient-to-r from-transparent via-sky-300/70 to-transparent" />
-          <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-blue-500/20 blur-3xl" />
-          <div className="pointer-events-none absolute -bottom-24 -left-20 h-72 w-72 rounded-full bg-amber-400/10 blur-3xl" />
+        <section className="relative overflow-hidden rounded-[2rem] border border-sky-200/25 bg-gradient-to-br from-[#0d3b8c]/85 via-[#07245e]/85 to-[#041230]/92 p-8 shadow-[0_35px_100px_-25px_rgba(2,12,38,0.9)] backdrop-blur-md md:p-12">
+          <div className="pointer-events-none absolute inset-x-10 top-0 h-px bg-gradient-to-r from-transparent via-sky-200/75 to-transparent" />
+          <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-sky-400/25 blur-3xl" />
+          <div className="pointer-events-none absolute -bottom-24 -left-20 h-72 w-72 rounded-full bg-blue-500/20 blur-3xl" />
 
           <div className="grid items-center gap-10 lg:grid-cols-[1.2fr_0.8fr]">
             <div className="space-y-6">
-              <div className="inline-flex items-center gap-2 rounded-full border border-sky-300/30 bg-sky-400/10 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-sky-100">
+              <div className="inline-flex items-center gap-2 rounded-full border border-sky-200/35 bg-sky-400/15 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-sky-100">
                 <span className="h-1.5 w-1.5 rounded-full bg-amber-300 shadow-[0_0_8px_#fcd34d]" />
                 {BRAND_NAME} · Khusus Genshin Impact
               </div>
 
               <h1 className="text-4xl font-black leading-[1.06] tracking-tight text-white sm:text-5xl lg:text-[3.45rem]">
-                <span className="bg-gradient-to-r from-amber-100 via-amber-300 to-sky-200 bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-white via-sky-100 to-amber-200 bg-clip-text text-transparent">
                   Jual Beli Akun Genshin Impian
                 </span>
               </h1>
 
-              <p className="max-w-xl text-sm leading-relaxed text-sky-100/80 sm:text-base">
+              <p className="max-w-xl text-sm leading-relaxed text-sky-100/85 sm:text-base">
                 Beli akun langsung diarahkan ke WhatsApp admin ({ADMIN_WA_RAW}), atau titip jual
                 dengan format otomatis. Dilengkapi bukti pengecekan keamanan dan testimoni.
               </p>
@@ -57,19 +57,19 @@ export default function HomePage() {
               <div className="flex flex-wrap gap-3.5 pt-1">
                 <a
                   href="#katalog"
-                  className="rounded-xl bg-gradient-to-r from-amber-200 via-amber-300 to-amber-500 px-6 py-3.5 text-sm font-extrabold text-slate-950 shadow-[0_12px_28px_-8px_rgba(245,158,11,0.45)] transition hover:brightness-110"
+                  className="rounded-xl bg-gradient-to-r from-amber-200 via-amber-300 to-amber-500 px-6 py-3.5 text-sm font-extrabold text-slate-950 shadow-[0_12px_28px_-8px_rgba(245,158,11,0.5)] transition hover:brightness-110"
                 >
                   Beli Akun Genshin
                 </a>
                 <a
                   href="#jual-akun"
-                  className="rounded-xl border border-sky-300/30 bg-sky-950/40 px-6 py-3.5 text-sm font-semibold text-sky-100 backdrop-blur transition hover:border-amber-200/60 hover:bg-sky-800/40"
+                  className="rounded-xl border border-sky-200/35 bg-[#061d4d]/60 px-6 py-3.5 text-sm font-semibold text-sky-100 backdrop-blur transition hover:border-amber-200/65 hover:bg-[#0b2f78]/70"
                 >
                   Jual Akun ke Admin
                 </a>
               </div>
 
-              <div className="flex flex-wrap gap-6 pt-2 text-xs text-sky-200/75">
+              <div className="flex flex-wrap gap-6 pt-2 text-xs text-sky-100/80">
                 <span>
                   Akun Ready: <strong className="text-amber-200">{availableCount}</strong>
                 </span>
@@ -85,7 +85,7 @@ export default function HomePage() {
             {featured && (
               <Link
                 href={`/akun/${featured.id}`}
-                className="group overflow-hidden rounded-2xl border border-sky-300/20 bg-[#050d1c]/70"
+                className="group overflow-hidden rounded-2xl border border-sky-200/25 bg-[#041230]/75"
               >
                 <img
                   src={featured.image ?? "/furina.png"}
@@ -111,7 +111,7 @@ export default function HomePage() {
         <MarketplaceSections accounts={ACCOUNTS} adminWa={ADMIN_WA} />
       </main>
 
-      <footer className="mt-20 border-t border-sky-300/15 bg-[#050c1a]/70 py-8 text-center text-xs text-sky-200/75">
+      <footer className="mt-20 border-t border-sky-200/20 bg-[#041230]/80 py-8 text-center text-xs text-sky-100/80">
         {BRAND_NAME} · Khusus Jual Beli Akun Genshin Impact · WA Admin: {ADMIN_WA_RAW}
       </footer>
     </div>
